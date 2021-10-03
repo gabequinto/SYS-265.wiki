@@ -1,4 +1,4 @@
-1. The first step to building this was creating an empty directory to use for the dockerized application. Then I created a file called “Dockerfile” in that directory. Make the edits as seen in my file. Here is the Dockerfile I created  Dockerfile.
+1. The first step to building this was creating an empty directory to use for the dockerized application. Then I created a file called “Dockerfile” in that directory. Make the edits as seen in my file. Here is the Dockerfile I created [Docker File](https://github.com/gabequinto/SYS-265/blob/main/Dockerfile). 
 
 2. Next create a new file in the same directory named “requirements.txt” and make the edits as seen in my file. Here is the requirements file that I created requirments.txt.
 
