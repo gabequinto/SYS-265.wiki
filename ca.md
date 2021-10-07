@@ -17,3 +17,15 @@ scp websrv.csr root@<ca ip>:/etc/pki/CA
 *On CA
 openssl ca -out websrv.crt -infiles websrv.csr
 scp websrv.crt root@<websrv ip>:/
+
+* ON webserver copy files 
+web server certificate /etc/pki/tls/certs
+web server private key : /etc/pki/tls/private
+yum -y install mod_ssl
+*update /etc/httpd/conf.d/ssl.conf
+SSLCertificateFile match name and path of certificate
+SSLCertificateKeyFile make sur ethe path and filename match key file
+firewall-cmd --permanent --add-port=443/*
+sysemtctl restart httpd
+
+
